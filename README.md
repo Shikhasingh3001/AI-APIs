@@ -1,2 +1,6 @@
 # AI-APIs
-Here I am adding both Open AI and gemeni keys 
+Here I am adding both Open AI and gemeni keys -
+
+
+Gemeni - AIzaSyCTX8i18NFJSG7MZnlIN4OO2eIrTB1YRDM
+Open AI -10U99DyB0pb9llzeJeqOck5IsgA2ZNVxP1SKI8NyCzYXC76MatF7JQQJ99BFAC77bzfXJ3w3AAABACOGGcMJ
